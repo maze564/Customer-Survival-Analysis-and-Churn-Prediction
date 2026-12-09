@@ -32,6 +32,9 @@ This project implements a complete end-to-end ML pipeline for predicting custome
 8. **Data Versioning** - DVC-based version control
 9. **Model Training** - Train and evaluate ML models
 
+## Project app
+<img width="1920" height="1116" alt="image" src="https://github.com/user-attachments/assets/0c1656b2-59af-4985-aa60-470a4ccf72bf" />
+
 ## Project Structure
 
 ```
